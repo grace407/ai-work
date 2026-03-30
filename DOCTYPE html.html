@@ -1,0 +1,974 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=utf-8">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:新細明體;
+	panose-1:2 2 5 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Microsoft JhengHei UI";
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:"\@新細明體";
+	panose-1:2 1 6 1 0 1 1 1 1 1;}
+@font-face
+	{font-family:"\@Microsoft JhengHei UI";}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0cm;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoNoSpacing, li.MsoNoSpacing, div.MsoNoSpacing
+	{mso-style-link:"無間距 字元";
+	margin:0cm;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:24.0pt;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+span.a
+	{mso-style-name:"無間距 字元";
+	mso-style-link:無間距;
+	font-family:"Microsoft JhengHei UI",sans-serif;}
+p.msonormal0, li.msonormal0, div.msonormal0
+	{mso-style-name:msonormal;
+	margin-right:0cm;
+	margin-left:0cm;
+	font-size:12.0pt;
+	font-family:"新細明體",serif;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:72.0pt 90.0pt 72.0pt 90.0pt;
+	layout-grid:18.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=ZH-TW style='word-wrap:break-word;text-justify-trim:punctuation'>
+
+<div class=WordSection1 style='layout-grid:18.0pt'>
+
+<p class=MsoNormal><span lang=EN-US>&lt;!DOCTYPE html&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&lt;html lang=&quot;zh-Hant&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&lt;head&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;meta charset=&quot;UTF-8&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
+initial-scale=1.0&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;title&gt;WHO | </span><span
+style='font-family:"新細明體",serif'>未來食力</span><span lang=EN-US> - </span><span
+style='font-family:"新細明體",serif'>高級輕食早午餐實驗室</span><span lang=EN-US>&lt;/title&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    </span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;!-- </span><span style='font-family:
+"新細明體",serif'>引入</span><span lang=EN-US> Google Fonts: Exo 2 (</span><span
+style='font-family:"新細明體",serif'>標題</span><span lang=EN-US>) &amp; Noto Sans TC
+(</span><span style='font-family:"新細明體",serif'>內文</span><span lang=EN-US>)
+--&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Exo+2:wght@300;600;900&amp;family=Noto+Sans+TC:wght@300;500;700&amp;display=swap&quot;
+rel=&quot;stylesheet&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    </span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;!-- </span><span style='font-family:
+"新細明體",serif'>引入</span><span lang=EN-US> Tailwind CSS --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    </span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;script&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        tailwind.config = {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            theme: {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                extend: {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    colors: {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        tech: '#00F2FF',   
+// </span><span style='font-family:"新細明體",serif'>極光青</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        cyber: '#7000FF',  
+// </span><span style='font-family:"新細明體",serif'>星雲紫</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        accent: '#FF007A', 
+// </span><span style='font-family:"新細明體",serif'>電光桃紅</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        dark: '#020205',   
+// </span><span style='font-family:"新細明體",serif'>深淵黑</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    },</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    fontFamily: {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        exo: ['&quot;Exo
+2&quot;', 'sans-serif'],</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        sans: ['&quot;Noto
+Sans TC&quot;', 'sans-serif'],</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    },</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;/script&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;style&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        /* </span><span style='font-family:
+"新細明體",serif'>強制執行直角規範</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        * { border-radius: 0 !important; }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        </span></p>
+
+<p class=MsoNormal><span lang=EN-US>        body {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            background-color: #020205;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            color: #ffffff;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            scroll-behavior: smooth;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            overflow-x: hidden;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        /* </span><span style='font-family:
+"新細明體",serif'>科技感網格背景</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        .grid-bg {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            background-image: </span></p>
+
+<p class=MsoNormal><span lang=EN-US>                linear-gradient(to right, rgba(0,
+242, 255, 0.05) 1px, transparent 1px),</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                linear-gradient(to bottom, rgba(0,
+242, 255, 0.05) 1px, transparent 1px);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            background-size: 40px 40px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        /* </span><span style='font-family:
+"新細明體",serif'>霓虹發光文字</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        .neon-text {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            text-shadow: 0 0 10px rgba(0, 242,
+255, 0.7), 0 0 20px rgba(0, 242, 255, 0.3);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        /* </span><span style='font-family:
+"新細明體",serif'>玻璃擬態卡片</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        .glass-card {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            background: rgba(255, 255, 255,
+0.03);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            backdrop-filter: blur(10px);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            border: 1px solid rgba(0, 242, 255,
+0.15);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            transition: all 0.4s cubic-bezier(0.4,
+0, 0.2, 1);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        .glass-card:hover {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            border-color: #FF007A;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            background: rgba(255, 255, 255,
+0.07);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            transform: translateY(-5px);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        /* </span><span style='font-family:
+"新細明體",serif'>掃描線動畫</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        @keyframes scan {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            0% { top: -10%; opacity: 0; }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            50% { opacity: 1; }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            100% { top: 110%; opacity: 0; }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        .scanner {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            position: absolute;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            width: 100%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            height: 2px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            background: linear-gradient(90deg,
+transparent, #00F2FF, transparent);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            animation: scan 3s linear infinite;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            z-index: 20;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        /* </span><span style='font-family:
+"新細明體",serif'>按鈕掃描效果</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        .btn-glitch {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            position: relative;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            overflow: hidden;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        .btn-glitch::after {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            content: '';</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            position: absolute;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            top: 0; left: -100%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            width: 100%; height: 100%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            background: linear-gradient(90deg,
+transparent, rgba(255,255,255,0.2), transparent);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            transition: 0.5s;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        .btn-glitch:hover::after {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            left: 100%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;/style&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&lt;/head&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&lt;body class=&quot;font-sans
+antialiased&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;!-- </span><span style='font-family:
+"新細明體",serif'>導航欄</span><span lang=EN-US> --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;nav class=&quot;fixed w-full z-50
+border-b border-tech/20 bg-dark/80 backdrop-blur-md px-6 py-4 flex
+justify-between items-center&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div class=&quot;font-exo
+text-3xl font-black tracking-tighter text-tech italic neon-text&quot;&gt;WHO.&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div class=&quot;hidden md:flex
+space-x-10 text-[10px] tracking-[0.3em] uppercase font-bold text-gray-400&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;a href=&quot;#about&quot; class=&quot;hover:text-tech
+transition&quot;&gt;System Mission&lt;/a&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;a href=&quot;#products&quot;
+class=&quot;hover:text-tech transition&quot;&gt;Nutrient Nodes&lt;/a&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;a href=&quot;#booking&quot;
+class=&quot;hover:text-tech transition&quot;&gt;Booking Protocol&lt;/a&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;a href=&quot;#trust&quot; class=&quot;hover:text-tech
+transition&quot;&gt;User Logs&lt;/a&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;button class=&quot;border
+border-tech text-tech px-6 py-2 text-xs font-bold uppercase hover:bg-tech
+hover:text-dark transition btn-glitch&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            Access System</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;/nav&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;!-- </span><span style='font-family:
+"新細明體",serif'>首屏區塊</span><span lang=EN-US> (Hero Section) --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;section class=&quot;relative
+h-screen flex items-center justify-center grid-bg overflow-hidden&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div class=&quot;absolute
+inset-0 bg-gradient-to-b from-dark via-transparent to-dark&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        </span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;!-- </span><span
+style='font-family:"新細明體",serif'>背景</span><span lang=EN-US> SVG </span><span
+style='font-family:"新細明體",serif'>動畫</span><span lang=EN-US>: </span><span
+style='font-family:"新細明體",serif'>幾何裝飾</span><span lang=EN-US> --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;svg class=&quot;absolute w-full
+h-full opacity-20 pointer-events-none&quot; viewBox=&quot;0 0 100 100&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;line x1=&quot;0&quot; y1=&quot;20&quot;
+x2=&quot;100&quot; y2=&quot;20&quot; stroke=&quot;#00F2FF&quot; stroke-width=&quot;0.1&quot;
+/&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;line x1=&quot;0&quot; y1=&quot;80&quot;
+x2=&quot;100&quot; y2=&quot;80&quot; stroke=&quot;#7000FF&quot; stroke-width=&quot;0.1&quot;
+/&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;circle cx=&quot;20&quot; cy=&quot;50&quot;
+r=&quot;15&quot; stroke=&quot;#00F2FF&quot; fill=&quot;none&quot; stroke-width=&quot;0.05&quot;
+/&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/svg&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div class=&quot;relative z-10
+text-center px-4 max-w-5xl&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;inline-block
+border border-tech/40 px-3 py-1 mb-6 text-tech text-[10px] tracking-[0.4em]
+uppercase animate-pulse&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                Initiating Bio-Upgrade...</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;h1 class=&quot;font-exo
+text-6xl md:text-9xl font-black mb-6 tracking-tighter italic uppercase
+leading-none&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                WHO IS &lt;span class=&quot;text-transparent
+bg-clip-text bg-gradient-to-r from-tech to-cyber&quot;&gt;YOUR NEXT?&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/h1&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;p class=&quot;text-lg
+md:text-2xl text-gray-400 mb-12 max-w-2xl mx-auto tracking-widest font-light
+leading-relaxed&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                </span><span
+style='font-family:"新細明體",serif'>定義未來食力。我們將營養轉化為數據，</span><span lang=EN-US>&lt;br&gt;</span><span
+style='font-family:"新細明體",serif'>為追求卓越的靈魂提供最精準的能量供給。</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;flex
+flex-col md:flex-row gap-6 justify-center items-center&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;a href=&quot;#booking&quot;
+class=&quot;group bg-accent px-12 py-5 font-black text-xl uppercase
+tracking-tighter hover:brightness-125 transition
+shadow-[0_0_30px_rgba(255,0,122,0.4)] btn-glitch&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    </span><span
+style='font-family:"新細明體",serif'>立即開始預約</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/a&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;a href=&quot;#products&quot;
+class=&quot;text-white border border-white/20 px-12 py-5 font-black text-xl
+uppercase tracking-tighter hover:bg-white hover:text-dark transition&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    </span><span
+style='font-family:"新細明體",serif'>瀏覽功能菜單</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/a&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;/section&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;!-- </span><span style='font-family:
+"新細明體",serif'>品牌使命故事</span><span lang=EN-US> (About) --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;section id=&quot;about&quot; class=&quot;py-32
+px-6 max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div class=&quot;relative&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;scanner&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;border
+border-tech/20 p-2&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;img src=&quot;https://images.unsplash.com/photo-1543362906-acfc16c67564?q=80&amp;w=1000&amp;auto=format&amp;fit=crop&quot;
+</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                     alt=&quot;</span><span
+style='font-family:"新細明體",serif'>未來感烹飪</span><span lang=EN-US>&quot; class=&quot;grayscale
+group-hover:grayscale-0 transition duration-700&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;absolute
+-top-4 -left-4 w-20 h-20 border-t-2 border-l-2 border-tech&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;absolute
+-bottom-4 -right-4 w-20 h-20 border-b-2 border-r-2 border-accent&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;h2 class=&quot;font-exo
+text-4xl font-black mb-8 italic uppercase flex items-center&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;span class=&quot;w-12
+h-[2px] bg-tech mr-4&quot;&gt;&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                Mission_Protocol</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/h2&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;p class=&quot;text-gray-400
+text-xl leading-relaxed mb-8 font-light&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                </span><span
+style='font-family:"新細明體",serif'>「</span><span lang=EN-US>WHO</span><span
+style='font-family:"新細明體",serif'>」不只是一間餐酒館，它是對現代生活效能的終極反思。我們拋棄傳統早午餐的負擔，改以「低溫烹飪」與「機能食材」重新建構每一道料理。</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;grid
+grid-cols-2 gap-8 border-t border-white/10 pt-10&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;div class=&quot;text-tech
+font-exo text-3xl font-bold mb-2&quot;&gt;01_</span><span style='font-family:
+"新細明體",serif'>精準</span><span lang=EN-US>&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;p class=&quot;text-gray-500
+text-sm italic uppercase tracking-widest&quot;&gt;Precision Nutrition&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;div class=&quot;text-cyber
+font-exo text-3xl font-bold mb-2&quot;&gt;02_</span><span style='font-family:
+"新細明體",serif'>機能</span><span lang=EN-US>&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;p class=&quot;text-gray-500
+text-sm italic uppercase tracking-widest&quot;&gt;Functional Energy&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;/section&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;!-- </span><span style='font-family:
+"新細明體",serif'>精選產品展示</span><span lang=EN-US> (Products) --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;section id=&quot;products&quot; class=&quot;py-32
+bg-[#05050a] relative&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div class=&quot;max-w-7xl
+mx-auto px-6 text-center mb-24&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;h2 class=&quot;font-exo
+text-5xl font-black mb-4 italic uppercase&quot;&gt;Selected Nodes&lt;/h2&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;p class=&quot;text-tech
+tracking-[0.5em] text-xs uppercase font-bold animate-pulse&quot;&gt;</span><span
+style='font-family:"新細明體",serif'>精選未來供能方案</span><span lang=EN-US>&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        </span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div class=&quot;max-w-7xl
+mx-auto px-6 grid md:grid-cols-3 gap-8&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;!-- </span><span
+style='font-family:"新細明體",serif'>產品卡片</span><span lang=EN-US> 1 --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;glass-card
+flex flex-col&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;relative
+overflow-hidden h-72&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;img src=&quot;https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&amp;w=1000&amp;auto=format&amp;fit=crop&quot;
+</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                         alt=&quot;</span><span
+style='font-family:"新細明體",serif'>健康輕食碗</span><span lang=EN-US>&quot; class=&quot;w-full
+h-full object-cover&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;div class=&quot;absolute
+top-4 right-4 bg-dark/80 border border-tech px-2 py-1 text-[10px] text-tech
+font-mono&quot;&gt;ID: 404_BOWL&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;p-8
+flex-grow flex flex-col&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;h3 class=&quot;font-exo
+text-2xl font-bold mb-4 tracking-tighter uppercase italic&quot;&gt;</span><span
+style='font-family:"新細明體",serif'>極光低醣溫沙拉</span><span lang=EN-US>&lt;/h3&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;p class=&quot;text-gray-500
+text-sm mb-8 leading-relaxed&quot;&gt;</span><span style='font-family:"新細明體",serif'>內含舒肥雞胸、有機紅藜麥、羽衣甘藍及獨家調配電解質醬汁。專為腦力勞動者設計。</span><span
+lang=EN-US>&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;div class=&quot;mt-auto
+flex justify-between items-end border-t border-white/5 pt-6&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        &lt;div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                            &lt;span class=&quot;block
+text-[10px] text-gray-600 uppercase font-bold mb-1&quot;&gt;Energy Value&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                            &lt;span class=&quot;font-exo
+text-2xl text-tech font-black italic&quot;&gt;$420&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        &lt;button class=&quot;bg-white
+text-dark px-4 py-2 text-xs font-black uppercase tracking-widest hover:bg-tech
+transition&quot;&gt;Inject&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;!-- </span><span
+style='font-family:"新細明體",serif'>產品卡片</span><span lang=EN-US> 2 --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;glass-card
+flex flex-col border-accent/40&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;relative
+overflow-hidden h-72&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;img src=&quot;https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&amp;w=1000&amp;auto=format&amp;fit=crop&quot;
+</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                         alt=&quot;</span><span
+style='font-family:"新細明體",serif'>酪梨吐司</span><span lang=EN-US>&quot; class=&quot;w-full
+h-full object-cover&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;div class=&quot;absolute
+top-4 right-4 bg-dark/80 border border-accent px-2 py-1 text-[10px] text-accent
+font-mono&quot;&gt;ID: 200_TOAST&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;p-8
+flex-grow flex flex-col&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;h3 class=&quot;font-exo
+text-2xl font-bold mb-4 tracking-tighter uppercase italic&quot;&gt;</span><span
+style='font-family:"新細明體",serif'>核心修復開放三明治</span><span lang=EN-US>&lt;/h3&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;p class=&quot;text-gray-500
+text-sm mb-8 leading-relaxed&quot;&gt;</span><span style='font-family:"新細明體",serif'>酸種麵包配搭新鮮酪梨、煙燻鮭魚與低溫水煮蛋。優質脂肪酸與蛋白質的最佳比例。</span><span
+lang=EN-US>&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;div class=&quot;mt-auto
+flex justify-between items-end border-t border-white/5 pt-6&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        &lt;div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                            &lt;span class=&quot;block
+text-[10px] text-gray-600 uppercase font-bold mb-1&quot;&gt;Energy Value&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                            &lt;span class=&quot;font-exo
+text-2xl text-tech font-black italic&quot;&gt;$380&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        &lt;button class=&quot;bg-white
+text-dark px-4 py-2 text-xs font-black uppercase tracking-widest hover:bg-tech
+transition&quot;&gt;Inject&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;!-- </span><span
+style='font-family:"新細明體",serif'>產品卡片</span><span lang=EN-US> 3 (</span><span
+style='font-family:"新細明體",serif'>修正圖片</span><span lang=EN-US>) --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;glass-card
+flex flex-col&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;relative
+overflow-hidden h-72&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;img src=&quot;https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&amp;w=1000&amp;auto=format&amp;fit=crop&quot;
+</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                         alt=&quot;</span><span
+style='font-family:"新細明體",serif'>特調藍色飲品</span><span lang=EN-US>&quot; class=&quot;w-full
+h-full object-cover&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;div class=&quot;absolute
+top-4 right-4 bg-dark/80 border border-tech px-2 py-1 text-[10px] text-tech
+font-mono&quot;&gt;ID: 808_BREW&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;p-8
+flex-grow flex flex-col&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;h3 class=&quot;font-exo
+text-2xl font-bold mb-4 tracking-tighter uppercase italic&quot;&gt;</span><span
+style='font-family:"新細明體",serif'>零重力電光特調</span><span lang=EN-US>&lt;/h3&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;p class=&quot;text-gray-500
+text-sm mb-8 leading-relaxed&quot;&gt;</span><span style='font-family:"新細明體",serif'>注入微型氣泡與天然藍色維生素，瞬時喚醒神經網絡。清爽、無重力，專為靈感渴求者調配。</span><span
+lang=EN-US>&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;div class=&quot;mt-auto
+flex justify-between items-end border-t border-white/5 pt-6&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        &lt;div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                            &lt;span class=&quot;block
+text-[10px] text-gray-600 uppercase font-bold mb-1&quot;&gt;Energy Value&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                            &lt;span class=&quot;font-exo
+text-2xl text-tech font-black italic&quot;&gt;$240&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        &lt;button class=&quot;bg-white
+text-dark px-4 py-2 text-xs font-black uppercase tracking-widest hover:bg-tech
+transition&quot;&gt;Inject&lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;/section&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;!-- </span><span style='font-family:
+"新細明體",serif'>預約區塊</span><span lang=EN-US> (</span><span style='font-family:
+"新細明體",serif'>新增</span><span lang=EN-US>: Booking Section) --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;section id=&quot;booking&quot; class=&quot;py-32
+px-6 grid-bg&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div class=&quot;max-w-4xl
+mx-auto glass-card p-12 border-tech/40 relative overflow-hidden&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;scanner&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;relative
+z-10 text-center&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;h2 class=&quot;font-exo
+text-4xl font-black mb-6 italic uppercase tracking-tighter&quot;&gt;Initialize_Booking&lt;/h2&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;p class=&quot;text-gray-400
+mb-10 tracking-widest font-light&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    </span><span
+style='font-family:"新細明體",serif'>接入</span><span lang=EN-US> WHO </span><span
+style='font-family:"新細明體",serif'>系統，預定您的下次能量升級。</span><span lang=EN-US>&lt;br&gt;</span><span
+style='font-family:"新細明體",serif'>每日配額有限，請儘早鎖定您的</span><span lang=EN-US> Node</span><span
+style='font-family:"新細明體",serif'>。</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;grid
+md:grid-cols-2 gap-4 mb-8&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;div class=&quot;bg-white/5
+border border-white/10 p-4 text-left&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        &lt;span class=&quot;block
+text-[10px] text-tech uppercase font-bold mb-1&quot;&gt;Selected Location&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        &lt;span class=&quot;text-white
+font-exo&quot;&gt;XINYI_LAB_101&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;div class=&quot;bg-white/5
+border border-white/10 p-4 text-left&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        &lt;span class=&quot;block
+text-[10px] text-tech uppercase font-bold mb-1&quot;&gt;Status&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                        &lt;span class=&quot;text-white
+font-exo animate-pulse&quot;&gt;SYSTEM_ONLINE&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;button class=&quot;w-full
+bg-tech text-dark py-5 font-black text-xl uppercase tracking-widest
+hover:bg-white transition btn-glitch
+shadow-[0_0_20px_rgba(0,242,255,0.4)]&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    </span><span
+style='font-family:"新細明體",serif'>立即鎖定席位</span><span lang=EN-US> (Connect)</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/button&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;/section&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;!-- </span><span style='font-family:
+"新細明體",serif'>用戶信任感</span><span lang=EN-US> (Trust) --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;section id=&quot;trust&quot; class=&quot;py-32
+px-6&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div class=&quot;max-w-4xl
+mx-auto&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;text-center
+mb-16&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;font-exo
+text-tech text-6xl font-black mb-4&quot;&gt;99.8%&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;p class=&quot;text-gray-500
+text-sm tracking-[0.4em] uppercase font-bold&quot;&gt;System Efficiency
+Reported by Users&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            </span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;grid
+md:grid-cols-2 gap-12&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;border-l-4
+border-tech pl-8 italic&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;p class=&quot;text-xl
+text-gray-300 mb-4 font-light&quot;&gt;&quot;</span><span style='font-family:
+"新細明體",serif'>這不只是早午餐，這是一種升級感。每次用餐完後，我的專注力明顯提升，不再有傳統餐後的倦怠。</span><span
+lang=EN-US>&quot;&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;cite class=&quot;text-tech
+font-bold not-italic font-exo tracking-widest&quot;&gt;— Alex Chen, Senior
+Developer&lt;/cite&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;border-l-4
+border-cyber pl-8 italic&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;p class=&quot;text-xl
+text-gray-300 mb-4 font-light&quot;&gt;&quot;</span><span style='font-family:
+"新細明體",serif'>視覺與味覺的雙重饗宴。</span><span lang=EN-US>WHO </span><span
+style='font-family:"新細明體",serif'>的直角美學與精準調味完全打中我的設計師靈魂。</span><span lang=EN-US>&quot;&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;cite class=&quot;text-cyber
+font-bold not-italic font-exo tracking-widest&quot;&gt;— Sarah Lin, Art
+Director&lt;/cite&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;/section&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;!-- </span><span style='font-family:
+"新細明體",serif'>底部</span><span lang=EN-US> (Footer) --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;footer class=&quot;bg-dark border-t
+border-white/10 pt-24 pb-12 px-6&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div class=&quot;max-w-7xl
+mx-auto grid md:grid-cols-4 gap-16 mb-24&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;col-span-2&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;font-exo
+text-5xl font-black text-tech italic mb-8 neon-text&quot;&gt;WHO.&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;p class=&quot;text-gray-500
+max-w-sm mb-10 leading-loose&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    </span><span
+style='font-family:"新細明體",serif'>台北市信義區未來大道</span><span lang=EN-US> 101 </span><span
+style='font-family:"新細明體",serif'>號</span> <span lang=EN-US>&lt;br&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    (02) 2345-6789 &lt;br&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    protocol@who.future</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;flex
+space-x-8&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;a href=&quot;#&quot;
+class=&quot;text-white hover:text-accent transition uppercase text-xs
+font-black tracking-widest&quot;&gt;Instagram&lt;/a&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;a href=&quot;#&quot;
+class=&quot;text-white hover:text-accent transition uppercase text-xs
+font-black tracking-widest&quot;&gt;Discord&lt;/a&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;a href=&quot;#&quot;
+class=&quot;text-white hover:text-accent transition uppercase text-xs
+font-black tracking-widest&quot;&gt;Twitter&lt;/a&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            </span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;!-- </span><span
+style='font-family:"新細明體",serif'>模擬地圖區塊</span><span lang=EN-US> --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div class=&quot;col-span-2
+h-72 border border-tech/20 bg-tech/5 relative flex items-center justify-center
+overflow-hidden&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;scanner&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;text-center
+z-10&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;div class=&quot;w-3
+h-3 bg-accent animate-ping mx-auto mb-4&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;p class=&quot;font-exo
+text-xs tracking-widest text-tech&quot;&gt;COORDINATES: 25.0330° N, 121.5654° E&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                    &lt;p class=&quot;text-gray-600
+text-[10px] mt-2 font-mono uppercase italic&quot;&gt;Secure Location_Locked&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;!-- </span><span
+style='font-family:"新細明體",serif'>地圖背景網格</span><span lang=EN-US> --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;div class=&quot;absolute
+inset-0 grid-bg opacity-20&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        </span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div class=&quot;max-w-7xl
+mx-auto pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between
+items-center text-[10px] text-gray-700 tracking-[0.4em] font-bold
+uppercase&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;p&gt;&amp;copy; 2026 WHO
+FUTURE FOOD PROTOCOL. All Rights Reserved.&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;p class=&quot;mt-4
+md:mt-0&quot;&gt;Encrypted by WHOCORP_OS&lt;/p&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;/footer&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&lt;/body&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&lt;/html&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+</div>
+
+</body>
+
+</html>
